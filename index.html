@@ -2,82 +2,10 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Xepa Beleza · ofertas de beleza todo dia</title>
-<meta name="description" content="Achados e cupons de beleza todo dia. Preço do anúncio, com a data em que vimos.">
-<meta property="og:title" content="Xepa Beleza · ofertas de beleza todo dia">
-<meta property="og:description" content="Achados e cupons de beleza todo dia.">
-<meta property="og:image" content="capivara.jpg">
-<meta name="theme-color" content="#E5383B">
-<!-- ID do Pixel da Meta: preencher quando existir. Vazio = o Pixel não carrega. -->
-<meta name="pixel" content="">
-<style>
-  :root { --rosa:#FF6FB5; --rosa2:#F0489B; --tinta:#1B1B1F; --creme:#FFF1D6; --vermelho:#E5383B; --vinho:#B7242A; --verde:#128C4A; --marinho:#14213D; --amarelo:#FFD23F; }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  body { min-height: 100svh; display: flex; flex-direction: column; background: var(--creme); color: var(--tinta);
-         font: 17px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  /* o toldo da feira: listras e a barra de recorte redondo */
-  .toldo { height: 74px; background: repeating-linear-gradient(90deg, var(--vermelho) 0 12.5%, #fff 12.5% 25%); border-top: 10px solid var(--vinho); position: relative; }
-  .toldo::after { content: ""; position: absolute; left: 0; right: 0; bottom: -30px; height: 31px;
-                  background: radial-gradient(ellipse 25% 100% at 25% 0, var(--vermelho) 98%, transparent 100%) 0 0 / 25% 31px repeat-x,
-                              radial-gradient(ellipse 25% 100% at 75% 0, #fff 98%, transparent 100%) 0 0 / 25% 31px repeat-x;
-                  filter: drop-shadow(0 4px 4px rgba(0,0,0,.12)); }
-  main { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 56px 18px 10px; text-align: center; max-width: 480px; width: 100%; margin: 0 auto; }
-  .capi { width: 148px; height: 148px; border-radius: 50%; border: 5px solid #fff; box-shadow: 0 10px 28px rgba(0,0,0,.18); }
-  .selo { display: inline-block; background: var(--amarelo); color: var(--marinho); font-weight: 900; letter-spacing: .04em; font-size: .8rem; padding: 6px 12px; border-radius: 8px; transform: rotate(-3deg); }
-  h1 { font-size: 1.9rem; line-height: 1.1; margin: 0; font-weight: 900; letter-spacing: -.02em; }
-  h1 b { color: var(--vermelho); }
-  p.sub { margin: 0; color: #4a4038; }
-  ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; width: 100%; }
-  li { background: #fff; border-radius: 14px; padding: 12px 14px; text-align: left; box-shadow: 0 2px 0 rgba(0,0,0,.08); display: flex; gap: 10px; align-items: center; }
-  li span { font-size: 1.3rem; }
-  .botao { display: block; width: 100%; background: var(--verde); color: #fff; text-decoration: none; font-weight: 800; font-size: 1.15rem;
-           padding: 18px; border-radius: 16px; text-align: center; box-shadow: 0 6px 0 #0c6a37; }
-  .botao:active { transform: translateY(3px); box-shadow: 0 3px 0 #0c6a37; }
-  .botao:focus-visible { outline: 3px solid var(--tinta); outline-offset: 3px; }
-  .nota { font-size: .85rem; color: #6a5d52; margin: 0; }
-  footer { padding: 14px 16px 22px; text-align: center; font-size: .8rem; color: #6a5d52; }
-</style>
+<title>Xepa Beleza</title>
+<meta http-equiv="refresh" content="0; url=https://xepabeleza.pages.dev/">
+<link rel="canonical" href="https://xepabeleza.pages.dev/">
+<script>location.replace('https://xepabeleza.pages.dev/');</script>
 </head>
-<body>
-<div class="toldo" aria-hidden="true"></div>
-<main>
-  <img class="capi" src="capivara.jpg" width="148" height="148" alt="A capivara da Xepa, com uma laranja na cabeça">
-  <span class="selo">FIM DE FEIRA TODO DIA</span>
-  <h1>Ofertas de <b>beleza</b> todo dia, num lugar só</h1>
-  <p class="sub">A gente garimpa os anúncios e manda o achado com o preço e a data em que foi visto.</p>
-  <ul>
-    <li><span>💄</span> Maquiagem e skincare com desconto do anúncio</li>
-    <li><span>🧴</span> Cabelo: kits, secadores e finalizadores</li>
-    <li><span>🎟️</span> Cupom: a gente avisa quando tem e como ativar</li>
-  </ul>
-  <a class="botao" id="entrar" href="https://t.me/XepaBeleza" rel="noopener">Entrar no canal de ofertas</a>
-  <p class="nota" id="nota">Canal no Telegram. O grupo de WhatsApp abre em breve.</p>
-</main>
-<footer>Publicidade: as ofertas têm links de afiliado. O preço pode mudar; vale o do anúncio.</footer>
-<script>
-(function () {
-  // UM lugar para trocar o destino. Quando o grupo de WhatsApp existir:
-  //   var DESTINO = { url: 'https://chat.whatsapp.com/XXXX', botao: 'Entrar no grupo de ofertas', nota: 'Grupo no WhatsApp, só ofertas. Para sair é só sair.' };
-  var DESTINO = null;
-  var b = document.getElementById('entrar');
-  if (DESTINO && /^https:\/\/chat\.whatsapp\.com\//.test(DESTINO.url)) {
-    b.href = DESTINO.url; b.textContent = DESTINO.botao; document.getElementById('nota').textContent = DESTINO.nota;
-  }
-  var m = document.querySelector('meta[name="pixel"]');
-  var id = m && m.content.trim();
-  if (id) {
-    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
-    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
-    document,'script','https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', id);
-    fbq('track', 'PageView');
-  }
-  b.addEventListener('click', function () { if (window.fbq) fbq('track', 'Lead'); });
-})();
-</script>
-</body>
+<body><a href="https://xepabeleza.pages.dev/">Xepa Beleza</a></body>
 </html>
